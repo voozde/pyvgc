@@ -15,7 +15,7 @@ from .moves import Move
 from .pokemon import Pokemon
 
 MECHANICS = ("MegaEvolution", "ZMoves", "Dynamax", "Teratype")
-REGULATION_ORDER = ("M-A", "M-B", "M-C")
+REGULATION_ORDER = ("M-A", "M-B", "M-C", "M-D")
 PLATFORM_ORDER = ("Cartridge", "Simulator")
 _MISSING_DATA_VALUE = "n/a"
 _METADATA_FILE = resources.files("pyvgc.data").joinpath(

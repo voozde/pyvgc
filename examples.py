@@ -99,6 +99,7 @@ if __name__ == "__main__":
     print("Regulation M-A contents:", regulation_description("M-A"))
     print("Regulation M-B contents:", regulation_description("M-B"))
     print("Regulation M-C contents:", regulation_description("M-C"))
+    print("Regulation M-D contents:", regulation_description("M-D"))
     print("Signature moves:", signature_moves("M-C"))
     print("Pokémon that learn 'Follow Me' in reg M-C:", get_pokemon_for_move("Follow Me", regulation="M-C"))
     print("Movepool for 'Venusaur' in reg M-C:", get_movepool_for_pokemon("Venusaur", regulation="M-C"))

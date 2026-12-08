@@ -3,6 +3,13 @@
 
 # Dates use the YYYY-MM-DD format.
 
+- 2026-12-07
+    - Added Regulation M-D roster, Mega Evolutions, held items, and movepools.
+    - Added the six announced move unlocks, ten newly available moves, and the
+      five December move accuracy adjustments to the current data catalogs.
+    - Sourced M-D data from the specified GameWith regulation page and its
+      linked Pokémon pages; prior regulation snapshots remain unchanged.
+
 - 2026-11-05 (0.0.3.3, current release)
     - Made spread damage modifiers battle-logic-specific; singles ignores
       spread-move metadata and explicit spread settings.

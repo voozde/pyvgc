@@ -10,7 +10,7 @@ You may consult its official pypi page at [https://pypi.org/project/pyvgc/](http
 
 It requires only a Python3.9+ environment and the standard library. It is currently in alpha development, but it can be used for basic Pokémon data science and damage calculations.
 
-The current version supports the current Pokémon Champions regulations (m-a, m-b and m-c)
+The current version supports Pokémon Champions Regulations M-A through M-D.
 
 For some examples of what you can currently do, please check examples.py or the pyvgc_tutorial.ipynb notebook.
 

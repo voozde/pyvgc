@@ -1,0 +1,45 @@
+Showcase tournament chronology
+==============================
+
+Events are listed by tournament start date, oldest first, and grouped by
+regulation. Dates and event names are from the Limitless VGC tournament
+listings. Each entry points to the corresponding Day 2 dataset in this folder.
+
+Regulation M-A
+--------------
+2026-05-30 | Regional Indianapolis, IN
+    m-a/regional-indianapolis-in-day-2.json
+2026-06-06 | Special Event Turin
+    m-a/special-event-turin-day-2.json
+2026-06-11 | NAIC 2026, New Orleans
+    m-a/naic-2026-new-orleans-day-2.json
+
+Regulation M-B
+--------------
+2026-08-27 | World Championships 2026
+    m-b/world-championships-2026-day-2.json
+
+Regulation M-C
+--------------
+2026-09-19 | Regional Baltimore, MD
+    m-c/regional-baltimore-md-day-2.json
+2026-09-26 | Regional Brisbane
+    m-c/regional-brisbane-day-2.json
+2026-09-26 | Regional Frankfurt
+    m-c/regional-frankfurt-day-2.json
+2026-10-03 | Regional Recife
+    m-c/regional-recife-day-2.json
+2026-10-10 | Regional Louisville, KY
+    m-c/regional-louisville-ky-day-2.json
+2026-10-17 | Regional Nice
+    m-c/regional-nice-day-2.json
+2026-10-24 | Regional Puebla
+    m-c/regional-puebla-day-2.json
+2026-10-31 | Regional Gdańsk
+    m-c/gdansk_day_2.json
+
+Sources
+-------
+M-A: https://limitlessvgc.com/tournaments?time=all&type=all&format=m-a&region=all
+M-B: https://limitlessvgc.com/tournaments?time=all&type=all&format=m-b&region=all
+M-C: https://limitlessvgc.com/tournaments?time=all&type=all&format=m-c&region=all

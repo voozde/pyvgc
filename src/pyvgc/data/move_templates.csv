@@ -77,6 +77,8 @@ Coaching,Status,always-hit,n/a,Fighting,12,false
 Coil,Status,always-hit,n/a,Poison,20,false
 Comeuppance,Physical,100,n/a,Dark,12,false
 Confuse Ray,Status,100,n/a,Ghost,12,false
+Conversion,Status,always-hit,n/a,Normal,20,false
+Conversion 2,Status,always-hit,n/a,Normal,20,false
 Copycat,Status,always-hit,n/a,Normal,20,false
 Corrosive Gas,Status,100,n/a,Poison,20,true
 Cosmic Power,Status,always-hit,n/a,Psychic,20,false
@@ -90,6 +92,7 @@ Cross Chop,Physical,80,100,Fighting,8,false
 Cross Poison,Physical,100,70,Poison,20,false
 Crunch,Physical,100,80,Dark,16,false
 Crush Claw,Physical,95,75,Normal,12,false
+Crush Grip,Physical,100,120,Normal,8,false
 Curse,Status,always-hit,n/a,Ghost,12,false
 Dark Pulse,Special,100,80,Dark,16,false
 Darkest Lariat,Physical,100,85,Dark,12,false
@@ -103,6 +106,7 @@ Dire Claw,Physical,100,80,Poison,16,false
 Disable,Status,100,n/a,Normal,20,false
 Discharge,Special,100,80,Electric,16,true
 Dive,Physical,100,80,Water,12,false
+Doodle,Status,100,n/a,Normal,12,false
 Double Hit,Physical,90,35,Normal,12,false
 Double Shock,Physical,always-hit,120,Electric,8,false
 Double Team,Status,always-hit,n/a,Normal,16,false
@@ -112,6 +116,7 @@ Dragon Cheer,Status,always-hit,n/a,Dragon,16,false
 Dragon Claw,Physical,100,80,Dragon,16,false
 Dragon Dance,Status,always-hit,n/a,Dragon,20,false
 Dragon Darts,Physical,100,50,Dragon,12,false
+Dragon Energy,Special,100,150,Dragon,8,true
 Dragon Pulse,Special,100,85,Dragon,12,false
 Dragon Rush,Physical,75,100,Dragon,12,false
 Dragon Tail,Physical,90,60,Dragon,12,false
@@ -177,7 +182,7 @@ Forest's Curse,Status,100,n/a,Grass,20,false
 Foul Play,Physical,100,95,Dark,16,false
 Freeze-Dry,Special,100,70,Ice,20,false
 Frenzy Plant,Special,90,150,Grass,8,false
-Frost Breath,Special,90,60,Ice,12,false
+Frost Breath,Special,100,60,Ice,12,false
 Future Sight,Special,100,120,Psychic,12,false
 Gastro Acid,Status,100,n/a,Poison,12,false
 Giga Drain,Special,100,75,Grass,12,false
@@ -260,9 +265,11 @@ Low Kick,Physical,100,n/a,Fighting,20,false
 Low Sweep,Physical,100,65,Fighting,20,false
 Lumina Crash,Special,100,80,Psychic,12,false
 Lunge,Physical,100,80,Bug,16,false
+Luster Purge,Special,100,95,Psychic,8,false
 Mach Punch,Physical,100,40,Fighting,20,false
 Magic Powder,Status,100,n/a,Psychic,20,false
 Magic Room,Status,always-hit,n/a,Psychic,12,false
+Magma Storm,Special,75,100,Fire,8,false
 Magnet Rise,Status,always-hit,n/a,Electric,12,false
 Magnetic Flux,Status,always-hit,n/a,Electric,20,false
 Make It Rain,Special,95,120,Steel,8,true
@@ -272,13 +279,14 @@ Mega Kick,Physical,75,120,Normal,8,false
 Megahorn,Physical,85,120,Bug,12,false
 Memento,Status,100,n/a,Dark,12,false
 Metal Burst,Physical,100,n/a,Steel,12,false
-Metal Sound,Status,85,n/a,Steel,20,false
+Metal Sound,Status,100,n/a,Steel,20,false
 Meteor Assault,Physical,100,170,Fighting,8,false
 Meteor Beam,Special,90,120,Rock,12,false
 Meteor Mash,Physical,90,90,Steel,12,false
 Milk Drink,Status,always-hit,n/a,Normal,8,false
 Minimize,Status,always-hit,n/a,Normal,12,false
 Mirror Coat,Special,100,n/a,Psychic,20,false
+Mist Ball,Special,100,95,Psychic,8,false
 Misty Explosion,Special,100,100,Fairy,8,true
 Misty Terrain,Status,always-hit,n/a,Fairy,12,false
 Moonblast,Special,100,95,Fairy,16,false
@@ -298,6 +306,7 @@ No Retreat,Status,always-hit,n/a,Fighting,8,false
 Noble Roar,Status,100,n/a,Normal,20,false
 Nuzzle,Physical,100,20,Electric,20,false
 Octolock,Status,100,n/a,Fighting,16,false
+Order Up,Physical,100,80,Dragon,12,false
 Outrage,Physical,100,120,Dragon,12,false
 Overdrive,Special,100,80,Electric,12,true
 Overheat,Special,90,130,Fire,8,false
@@ -358,7 +367,7 @@ Rising Voltage,Special,100,70,Electric,20,false
 Roar,Status,always-hit,n/a,Normal,20,false
 Rock Blast,Physical,90,25,Rock,12,false
 Rock Polish,Status,always-hit,n/a,Rock,20,false
-Rock Slide,Physical,90,75,Rock,12,true
+Rock Slide,Physical,95,75,Rock,12,true
 Rock Tomb,Physical,95,60,Rock,16,false
 Rock Wrecker,Physical,90,150,Rock,8,false
 Role Play,Status,always-hit,n/a,Psychic,12,false
@@ -373,7 +382,7 @@ Scald,Special,100,80,Water,16,false
 Scale Shot,Physical,90,25,Dragon,20,false
 Scary Face,Status,100,n/a,Normal,12,false
 Scorching Sands,Special,100,70,Ground,12,false
-Screech,Status,85,n/a,Normal,20,false
+Screech,Status,100,n/a,Normal,20,false
 Seed Bomb,Physical,100,80,Grass,16,false
 Seismic Toss,Physical,100,n/a,Fighting,20,false
 Self-Destruct,Physical,100,200,Normal,8,true
@@ -420,7 +429,7 @@ Spite,Status,100,n/a,Ghost,12,false
 Stealth Rock,Status,always-hit,n/a,Rock,20,false
 Steel Beam,Special,95,140,Steel,8,false
 Steel Roller,Physical,100,130,Steel,8,false
-Steel Wing,Physical,90,70,Steel,20,false
+Steel Wing,Physical,100,70,Steel,20,false
 Sticky Web,Status,always-hit,n/a,Bug,20,false
 Stockpile,Status,always-hit,n/a,Normal,20,false
 Stomping Tantrum,Physical,100,75,Ground,12,false
@@ -461,6 +470,7 @@ Thief,Physical,100,60,Dark,20,false
 Thrash,Physical,100,120,Normal,12,false
 Throat Chop,Physical,100,80,Dark,16,false
 Thunder,Special,70,110,Electric,12,false
+Thunder Cage,Special,90,80,Electric,16,false
 Thunder Fang,Physical,95,65,Electric,16,false
 Thunder Punch,Physical,100,75,Electric,16,false
 Thunder Wave,Status,90,n/a,Electric,20,false

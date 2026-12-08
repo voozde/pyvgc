@@ -366,7 +366,7 @@ Adamant Nature
             with self.subTest(move=move_name):
                 self.assertFalse(get_move(move_name).is_spread)
 
-        for regulation_name in ("M-A", "M-B", "M-C"):
+        for regulation_name in ("M-A", "M-B", "M-C", "M-D"):
             regulation = load_regulation(regulation_name)
             for move in regulation.moves:
                 self.assertEqual(move.is_spread, get_move(move.name).is_spread)
@@ -379,7 +379,7 @@ Adamant Nature
         with move_csv.open("r", encoding="utf-8", newline="") as file:
             rows = list(csv.DictReader(file))
 
-        self.assertEqual(len(rows), 512)
+        self.assertEqual(len(rows), 522)
         self.assertIn("IsSpread", rows[0])
         self.assertTrue(all(
             row["IsSpread"] in {"true", "false"} for row in rows
@@ -401,6 +401,82 @@ Adamant Nature
             rows = list(csv.DictReader(file))
         pawmot = next(row for row in rows if row["PokemonName"] == "Pawmot")
         self.assertIn("Revival Blessing", pawmot["Moves"].split(";"))
+
+    def test_regulation_m_d_contains_its_roster_items_moves_and_unlocks(self):
+        """M-D exposes its new legal content without changing M-C history."""
+        regulation = load_regulation("M-D")
+
+        content_counts = (
+            len(regulation.pokemon),
+            len(regulation.items),
+            len(regulation.moves),
+            len(regulation.movepools),
+        )
+        self.assertEqual(content_counts, (432, 178, 517, 432))
+        self.assertIn("Dondozo", regulation.pokemon_names)
+        self.assertIn("Latias-Mega", regulation.pokemon_names)
+        self.assertIn("Heatran-Mega", regulation.pokemon_names)
+        self.assertIn("Tatsugiri-Curly-Mega", regulation.pokemon_names)
+        self.assertIn("Battle Bond", regulation.abilities["Greninja"])
+        self.assertEqual(
+            regulation.battle_logic,
+            get_battle_logic("Cartridge-Champions-Release-2026"),
+        )
+        self.assertEqual(
+            load_regulation("M-D", platform="Simulator").battle_logic,
+            get_battle_logic("Simulator-Champions-Release-2026"),
+        )
+        self.assertTrue(regulation.mechanic_available("MegaEvolution"))
+        self.assertEqual(
+            regulation.item("Choice Band").released_in_regulation,
+            "M-D",
+        )
+        self.assertEqual(get_item("Choice Band").name, "Choice Band")
+        self.assertEqual(Pokemon.load("Dondozo").number, 977)
+
+        expected_accuracy = {
+            "Frost Breath": 100,
+            "Metal Sound": 100,
+            "Rock Slide": 95,
+            "Screech": 100,
+            "Steel Wing": 100,
+        }
+        for move_name, accuracy in expected_accuracy.items():
+            with self.subTest(move=move_name):
+                self.assertEqual(
+                    regulation.get_move(move_name).accuracy,
+                    accuracy,
+                )
+
+        dragon_energy = regulation.get_move("Dragon Energy")
+        self.assertEqual(dragon_energy.base_power, 150)
+        self.assertTrue(dragon_energy.is_spread)
+        self.assertEqual(regulation.get_move("Order Up").base_power, 80)
+
+        unlocked_moves = (
+            ("Alakazam", "Psych Up"),
+            ("Emboar", "Slack Off"),
+            ("Beedrill", "Roost"),
+            ("Emolga", "Tailwind"),
+            ("Umbreon", "Wonder Room"),
+            ("Vaporeon", "Play Rough"),
+        )
+        for pokemon_name, move_name in unlocked_moves:
+            with self.subTest(pokemon=pokemon_name, move=move_name):
+                self.assertIn(
+                    move_name,
+                    {
+                        move.name
+                        for move in regulation.get_movepool_for_pokemon(
+                            pokemon_name
+                        )
+                    },
+                )
+
+        older_regulation = load_regulation("M-C")
+        self.assertNotIn("Dondozo", older_regulation.pokemon_names)
+        self.assertNotIn("Choice Band", older_regulation.items)
+        self.assertEqual(older_regulation.get_move("Rock Slide").accuracy, 90)
 
     def test_always_hit_and_status_moves_use_none_for_unimplemented_values(self):
         """Always-hit accuracy and Status base power use explicit None values."""
@@ -441,7 +517,7 @@ Adamant Nature
         self.assertIn("Description", rows[0])
         self.assertTrue(all(row["Description"].strip() for row in rows))
         descriptions = {row["ItemName"]: row["Description"] for row in rows}
-        for regulation in ("m_a", "m_b", "m_c"):
+        for regulation in ("m_a", "m_b", "m_c", "m_d"):
             path = resources.files("pyvgc.data").joinpath(
                 "regulations", regulation, "items.csv"
             )
@@ -471,7 +547,7 @@ Adamant Nature
 
     def test_regulations_support_shared_battle_logics(self):
         """Pokémon from different regulations work with a shared battle logic."""
-        regulation_names = ("M-A", "M-B", "M-C")
+        regulation_names = ("M-A", "M-B", "M-C", "M-D")
         logic_names = (
             "Cartridge-Champions-Release-2026",
             "Simulator-Champions-Release-2026",
