@@ -3,18 +3,19 @@
 
 # Dates use the YYYY-MM-DD format.
 
-- 2026-12-07
+- 2026-12-08 (0.0.4, current release)
     - Added Regulation M-D roster, Mega Evolutions, held items, and movepools.
     - Added the six announced move unlocks, ten newly available moves, and the
       five December move accuracy adjustments to the current data catalogs.
     - Sourced M-D data from the specified GameWith regulation page and its
       linked Pokémon pages; prior regulation snapshots remain unchanged.
+    - Updated package version metadata.
 
-- 2026-11-05 (0.0.3.3, current release)
+- 2026-11-05 (0.0.3.3)
     - Made spread damage modifiers battle-logic-specific; singles ignores
       spread-move metadata and explicit spread settings.
 
-- 2026-11-04 (0.0.3.2, current release)
+- 2026-11-04 (0.0.3.2)
     - Added functions to support json tournament loads into the package
     - Added functions to check and measure team similarity and find identical teams
 
@@ -25,7 +26,7 @@
 - 2026-11-03 (0.0.3)
     - Enable importing and exporting regulation-legal Pokémon Showdown sets.
 
-- 2026-11-03 (0.0.2.6, current release)
+- 2026-11-03 (0.0.2.6)
     - Renamed regulation learnsets to movepools and added Pokémon movesets of up
       to four regulation-legal moves.
     - Allowed equipped moves to be passed directly into damage calculations.
@@ -34,10 +35,10 @@
     - Bind loaded Pokémon to their regulation for move lookups.
     - Consolidate regulation movepool indexes and avoid eager circular imports.
 
-- 2026-11-02 (0.0.2.4, current release)
+- 2026-11-02 (0.0.2.4)
     - Updated package version metadata.
 
-- 2026-11-02 (0.0.2.3, current release)
+- 2026-11-02 (0.0.2.3)
     - Updated the package version metadata.
 
 - 2026-11-02 (0.0.2.1 release)
